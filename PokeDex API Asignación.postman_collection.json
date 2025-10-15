@@ -1,0 +1,147 @@
+{
+	"info": {
+		"_postman_id": "99a25b00-4c02-40d9-a5e9-e26fb71e59a0",
+		"name": "PokeDex API Asignación",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39789485"
+	},
+	"item": [
+		{
+			"name": "POST TEAM",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Equipo Legendario\",\r\n  \"members\": [\"mewtwo\", \"articuno\", \"zapdos\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/teams",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"teams"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET TEAM",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/teams/:teamId",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"teams",
+						":teamId"
+					],
+					"variable": [
+						{
+							"key": "teamId",
+							"value": "f1763231-79ca-4003-bed1-60bda401f121",
+							"description": "id del team"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PUT TEAM",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Equipo Legendario Actualizado\",\r\n  \"members\": [\"mew\", \"celebi\", \"jirachi\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/teams/:teamId",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"teams",
+						":teamId"
+					],
+					"variable": [
+						{
+							"key": "teamId",
+							"value": "f1763231-79ca-4003-bed1-60bda401f121"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE TEAM",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/teams/:teamId",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"teams",
+						":teamId"
+					],
+					"variable": [
+						{
+							"key": "teamId",
+							"value": "f1763231-79ca-4003-bed1-60bda401f121"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

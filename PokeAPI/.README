@@ -1,0 +1,35 @@
+Instrucciones para su funcionamiento:
+1- Crear en MysSQL la databse "pokedex_db" (no se uso LowDB por problemas en versiones)
+2- Ejecutar el comando en consola "npm start" lo que ejecutara el server.js para encender el servidor Express
+3- Desde Postman hacer pruebas con las siguientes URLs:
+
+Importante!!!!
+teamId se sustituye por el valor que aparece en MysSQL
+
+POST:
+http://localhost:3000/teams
+
+body:
+{
+  "name": "Equipo Legendario",
+  "members": ["mewtwo", "articuno", "zapdos"]
+}
+
+GET:
+http://localhost:3000/teams/teamId
+
+PUT:
+http://localhost:3000/teams/teamId
+
+body:
+{
+  "name": "Equipo Legendario Actualizado",
+  "members": ["mew", "celebi", "jirachi"]
+}
+
+DELETE:
+http://localhost:3000/teams/teamId
+
+Estos son los URLs del CRUD para usarlos, en caso de ocurrir un error lo marcara o si hay una validacion la indicará
+
+Para la ejecucion de los test se debe poner en consola "npm test" y se correran todos automaticamente
