@@ -33,3 +33,8 @@ http://localhost:3000/teams/teamId
 Estos son los URLs del CRUD para usarlos, en caso de ocurrir un error lo marcara o si hay una validacion la indicará
 
 Para la ejecucion de los test se debe poner en consola "npm test" y se correran todos automaticamente
+
+Equipo:
+Diego Alcantar
+Pablo Galan
+Francisco Baez
